@@ -1,0 +1,105 @@
+export const songs = [
+  {
+    id: 1,
+    name: "Doja",
+    file: require("../assets/songs/song (4).mp3"),
+    cover: require("../assets/cover/cover (3).jpg"),
+  },
+  {
+    id: 2,
+    name: "Let Her Go",
+    file: require("../assets/songs/song (5).mp3"),
+    cover: require("../assets/cover/cover (4).jpg"),
+  },
+  {
+    id: 3,
+    name: "Band4Band",
+    file: require("../assets/songs/song (6).mp3"),
+    cover: require("../assets/cover/cover (5).jpg"),
+  },
+    {
+    id: 4,
+    name: "Sprinters",
+    file: require("../assets/songs/song (7).mp3"),
+    cover: require("../assets/cover/cover (6).jpg"),
+  },
+  {
+    id: 5,
+    name: "Gata only",
+    file: require("../assets/songs/song (8).mp3"),
+    cover: require("../assets/cover/cover (7).jpg"),
+  },
+  {
+    id: 6,
+    name: "Did It First",
+    file: require("../assets/songs/song (10).mp3"),
+    cover: require("../assets/cover/cover (9).jpg"),
+  },
+  {
+    id: 7,
+    name: "All Girls Are Same",
+    file: require("../assets/songs/song (12).mp3"),
+    cover: require("../assets/cover/cover (11).jpg"),
+  },
+    {
+    id: 8,
+    name: "Already Dead",
+    file: require("../assets/songs/song (13).mp3"),
+    cover: require("../assets/cover/cover (16).jpg"),
+  },
+  {
+    id: 9,
+    name: "armed and dangerous",
+    file: require("../assets/songs/song (14).mp3"),
+    cover: require("../assets/cover/cover (17).jpg"),
+  },
+  {
+    id: 10,
+    name: "Band It",
+    file: require("../assets/songs/song (15).mp3"),
+    cover: require("../assets/cover/cover (18).jpg"),
+  },
+    {
+    id: 11,
+    name: "Juice WRLD Mix",
+    file: require("../assets/songs/song (16).mp3"),
+    cover: require("../assets/cover/cover (19).jpg"),
+  },
+  {
+    id: 12,
+    name: "BlueBery Faygo",
+    file: require("../assets/songs/song (17).mp3"),
+    cover: require("../assets/cover/cover (20).jpg"),
+  },
+  {
+    id: 13,
+    name: "prince of egypt",
+    file: require("../assets/songs/song (20).mp3"),
+    cover: require("../assets/cover/cover (23).jpg"),
+  },
+  {
+    id: 14,
+    name: "Krabby Step",
+    file: require("../assets/songs/song (21).mp3"),
+    cover: require("../assets/cover/cover (1).jpg"),
+  },
+    {
+    id: 15,
+    name: "Highest in the Room",
+    file: require("../assets/songs/song (22).mp3"),
+    cover: require("../assets/cover/cover (2).jpg"),
+  },
+  {
+    id: 16,
+    name: "Unforgettable",
+    file: require("../assets/songs/song (23).mp3"),
+    cover: require("../assets/cover/cover (3).jpg"),
+  },
+  {
+    id: 17,
+    name: "Arms Arround You",
+    file: require("../assets/songs/song (25).mp3"),
+    cover: require("../assets/cover/cover (5).jpg"),
+  },
+];
+ 
